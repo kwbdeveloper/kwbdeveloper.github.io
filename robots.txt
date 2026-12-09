@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kwbdeve.github.io/sun-market/sitemap.xml
